@@ -1,0 +1,5 @@
+# Internal promo playbooks (do not publish to the public GitHub repo)
+PUBLISH_GUIDE.md
+distribution/
+.DS_Store
+Thumbs.db
